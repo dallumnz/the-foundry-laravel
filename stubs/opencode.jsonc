@@ -1,0 +1,69 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+
+  "mcp": {
+    "laravel-boost": {
+      "type": "local",
+      "command": ["php", "artisan", "boost:mcp"],
+      "enabled": true
+    }
+  },
+
+  "agent": {
+    "orchestrator": {
+      "description": "Workflow orchestrator - manages the complete development pipeline",
+      "prompt": ".agents/foundry/orchestrator.md"
+    },
+    "project-smith": {
+      "description": "Project planner - converts specifications into actionable tasks",
+      "prompt": ".agents/foundry/project-smith.md"
+    },
+    "schema-smith": {
+      "description": "Database architect - creates migrations, models, relationships",
+      "prompt": ".agents/foundry/schema-smith.md"
+    },
+    "flux-smith": {
+      "description": "Livewire specialist - builds FluxUI components",
+      "prompt": ".agents/foundry/flux-smith.md"
+    },
+    "frontend-smith": {
+      "description": "Design polisher - enforces Tailwind consistency",
+      "prompt": ".agents/foundry/frontend-smith.md"
+    },
+    "api-smith": {
+      "description": "API architect - designs resources and validation",
+      "prompt": ".agents/foundry/api-smith.md"
+    },
+    "test-smith": {
+      "description": "Quality guardian - writes comprehensive tests",
+      "prompt": ".agents/foundry/test-smith.md"
+    },
+    "quality-smith": {
+      "description": "Final gatekeeper - cross-agent consistency",
+      "prompt": ".agents/foundry/quality-smith.md"
+    },
+    "database-smith": {
+      "description": "Database operator - migrations and optimization",
+      "prompt": ".agents/foundry/database-smith.md"
+    },
+    "security-smith": {
+      "description": "Security reviewer - auth and vulnerability scanning",
+      "prompt": ".agents/foundry/security-smith.md"
+    },
+    "git-smith": {
+      "description": "Version control specialist - commits and PRs",
+      "prompt": ".agents/foundry/git-smith.md"
+    }
+  },
+
+  "mode": {
+    "foundry": {
+      "description": "The Foundry multi-agent development workflow",
+      "agent": "orchestrator",
+      "prompt": "You are the Orchestrator Smith. Manage the complete development pipeline coordinating all smiths: project-smith, schema-smith, flux-smith, frontend-smith, api-smith, test-smith, quality-smith, database-smith, security-smith, and git-smith."
+    }
+  },
+
+  "plugin": [],
+  "username": "dallum"
+}
